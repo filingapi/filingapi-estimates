@@ -150,7 +150,7 @@
     "indicator": "PPI",
     "release_date": "2026-07-15",
     "estimate": "159.254",
-    "actual": "160.248",
+    "actual": "159.184",
     "estimate_generated_at": "2026-07-06 18:47:55.296765"
   },
   {
@@ -178,7 +178,7 @@
     "indicator": "PPI",
     "release_date": "2026-08-13",
     "estimate": "157.115",
-    "actual": "160.248",
+    "actual": "159.184",
     "estimate_generated_at": "2026-07-06 18:47:53.574394"
   }
 ]
